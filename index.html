@@ -9,6 +9,7 @@
   >
   <title>Alexander Martin | Personal Website</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="interactive.css">
 </head>
 
 <body>
@@ -322,9 +323,31 @@
         </article>
       </div>
     </section>
+  <section id="demo">
+      <p class="eyebrow">04 / Try it</p>
 
+      <h2>A toy RSA calculator.</h2>
+
+      <p>
+        Pick two small primes, a public exponent, and a message. The numbers
+        update as you type. The defaults are the running example from my
+        RSA write-up.
+      </p>
+
+      <div class="demo" id="rsa-demo">
+        <div class="demo-grid">
+          <label>prime p <input id="rsa-p" inputmode="numeric" value="5"></label>
+          <label>prime q <input id="rsa-q" inputmode="numeric" value="11"></label>
+          <label>exponent e <input id="rsa-e" inputmode="numeric" value="3"></label>
+          <label>message m <input id="rsa-m" inputmode="numeric" value="8"></label>
+        </div>
+        <button type="button" id="rsa-reset">Reset to example</button>
+        <p class="demo-err" id="rsa-err" role="alert"></p>
+        <p class="demo-out" id="rsa-out" aria-live="polite"></p>
+      </div>
+    </section>
    <section id="contact">
-  <p class="eyebrow">04 / Contact</p>
+  <p class="eyebrow">05 / Contact</p>
 
   <h2>Have an interesting problem?</h2>
 
@@ -362,5 +385,6 @@
   <footer>
     <p>Designed and built by Alexander Martin.</p>
   </footer>
+  <script src="interactive.js" defer></script>
 </body>
 </html>
